@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Savor Merchant",
+    "name": "Savor",
     "slug": "savor-merchant",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,7 +10,7 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.joel.savormerchant",
+      "package": "com.joel.savorclient",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -31,7 +31,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Savor Merchant memakai lokasi untuk menentukan posisi toko Anda."
+          "locationWhenInUsePermission": "Savor memakai lokasimu untuk menampilkan makanan terdekat."
         }
       ],
       "expo-secure-store"
@@ -40,6 +40,7 @@
       "eas": {
         "projectId": "1b48af50-00f3-45c7-a38f-4d263b569ba7"
       }
-    }
+    },
+    "owner": "vincentiustechnologys-team"
   }
 }
